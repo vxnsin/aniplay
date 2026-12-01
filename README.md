@@ -22,14 +22,14 @@ Anime in your living room: the TV or PC is the player, your phone is the remote.
 
 ## Features
 
-- **One TV, one session:** Every TV gets its own code. The QR code on the TV connects your phone to exactly that TV. Playback, history, continue watching and settings are separate per TV. Two people on the same Wi-Fi can watch different things at the same time without getting in each other's way.
-- **Search** right on your phone, or paste an aniworld link.
-- **Seasons, movies and episodes** with German and English titles and the available languages.
-- **Switch language and hoster** without losing your position.
-- **Continue watching:** Every episode resumes where you left off, per TV. Finished episodes get a checkmark. History and progress are stored in SQLite.
-- **AniWorld profile**, optional and per TV: enter your username and the remote shows recently watched, watchlist and subscriptions. Watched episodes are marked.
-- **Autoplay:** The next episode starts on its own, even across seasons. Can be turned off.
-- **Hoster fallback:** If a source won't play on the TV, aniplay automatically tries the next one.
+- One TV, one session: every TV gets its own code, and the QR code on the TV connects your phone to exactly that TV. Playback, history, continue watching and settings are separate per TV, so two people on the same Wi-Fi can watch different things at the same time.
+- Search right on your phone, or paste an aniworld link.
+- Seasons, movies and episodes with German and English titles and the available languages.
+- Switch language and hoster without losing your position.
+- Continue watching: every episode resumes where you left off, per TV. Finished episodes get a checkmark. History and progress are stored in SQLite.
+- AniWorld profile, optional and per TV: enter your username and the remote shows recently watched, watchlist and subscriptions. Watched episodes are marked.
+- Autoplay: the next episode starts on its own, even across seasons. You can turn it off.
+- Hoster fallback: if a source won't play on the TV, aniplay tries the next one.
 - Multiple phones can control the same TV. TVs can be named, e.g. "living room".
 - The current episode survives a server restart; every TV just keeps playing.
 - Light and dark mode, following the system setting.
