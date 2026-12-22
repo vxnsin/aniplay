@@ -1,0 +1,20 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/vxnsin/berth/main/schema/berth.schema.json
+#
+# Run it with berth (https://github.com/vxnsin/berth):
+#   berth lan on
+#   berth up
+schema: 1
+name: aniplay
+services:
+  app:
+    build:
+      context: .
+      dockerfile: Dockerfile.berth
+    port: 3000
+    expose: lan
+    env:
+      # Goes into the QR codes. Add the port when berth's proxy is not on port 80.
+      PUBLIC_URL: http://aniplay-berth.local
+    volumes:
+      data: /data
+    health: { http: /api/info }
